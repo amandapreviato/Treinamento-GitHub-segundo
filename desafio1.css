@@ -1,0 +1,148 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  margin: 44px 0 28px 76px;
+  padding-left: 40px;
+  padding-right: 100px;
+}
+
+.link-header {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  color: #989d9c;
+  cursor: pointer;
+  margin-right: 23px;
+}
+
+.button-signup {
+  background: rgb(144, 214, 38);
+  border-radius: 25px;
+  width: 124px;
+  height: 51px;
+  border: none;
+  font-size: 20px;
+  line-height: 29px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+h1 {
+  font-weight: 900;
+  font-size: 100px;
+  line-height: 29px;
+  color: #053266;
+
+  margin-top: 01px;
+}
+
+p {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 29px;
+  color: #848484;
+  width: 515px;
+  margin-top: 32px;
+  margin-bottom: 65px;
+}
+
+h2 {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 29px;
+  color: #3ccd07;
+  width: 515px;
+  margin-top: 32px;
+  margin-bottom: 65px;
+  font-weight: bold;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 60px;
+  padding: 20px 80px;
+}
+
+.image-principal {
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  margin-left: -40px;
+}
+
+.texto {
+  max-width: 450px;
+}
+
+.texto h1 {
+  font-size: 50px;
+  line-height: 1.1;
+  margin: 0 0 30px 0;
+}
+
+.texto h2 {
+  margin: 0;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 784px) {
+  img {
+    display: block;
+    margin: 0 auto;
+       width: 100%;
+    max-width: 320px;
+    height: auto;
+    transform: translateX(40px);
+  }
+
+  main {
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 20px;
+  }
+
+  .texto {
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+  }
+
+  .link-header {
+    display: none;
+  }
+
+  .button-signup {
+    margin-left: 70%;
+    margin-top: -10%;
+  }
+
+  .texto p {
+    font-size: 14px;
+    max-width: 300px;
+    line-height: 1.6;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .texto h2 {
+    font-size: 24px;
+    max-width: 300px;
+    line-height: 1.6;
+    margin: 0 auto;
+    margin-top: 10px;
+    text-align: center;
+  }
+}
